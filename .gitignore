@@ -40,3 +40,10 @@ postgres_data/
 
 # Git
 *.swp
+.terraform
+
+*.tfstate
+*.tfstate.backup
+
+*.tfvars
+final-project/terraform.tfstate.lock.info
